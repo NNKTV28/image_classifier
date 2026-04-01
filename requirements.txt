@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.26.4
+matplotlib>=3.9.1
+seaborn>=0.13.2
+pandas>=2.2.2
+scikit-learn>=1.5.1
+Pillow>=10.4.0
+jupyter>=1.0.0
